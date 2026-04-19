@@ -1,0 +1,9 @@
+cat > .gitignore <<EOF
+node_modules/
+venv/
+__pycache__/
+*.pyc
+backend/gcp-key.json
+.env
+dist/
+EOF
